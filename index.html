@@ -855,9 +855,6 @@
   manualDoneBtn.addEventListener('click', closeManual);
   manualOverlay.addEventListener('click', (e)=>{ if(e.target === manualOverlay) closeManual(); });
 
-  // Show automatically the first time the app loads
-  openManual();
-
   // ---- State ----
   let state = { age:null, gender:null, reps:null };
 
